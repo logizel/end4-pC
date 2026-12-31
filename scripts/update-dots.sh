@@ -3,7 +3,7 @@
 # Usage: update-dots.sh [--backup <name>]
 #   --backup   keep the current shell in ~/.config/quickshell/backups/<name>
 
-REPO="https://github.com/pctrade/end4-pC.git"
+REPO="https://github.com/logizel/end4-pC.git"
 DIR="$HOME/.config/quickshell"
 LIVE="$DIR/end4-pC"
 TMP="$DIR/end4-pC-tmp"
